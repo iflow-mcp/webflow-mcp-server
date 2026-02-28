@@ -1,7 +1,9 @@
 {
-  "name": "webflow-mcp-server",
+  "name": "@iflow-mcp/webflow-webflow-mcp-server",
   "version": "1.0.1",
-  "bin": "dist/index.js",
+  "bin": {
+    "iflow-mcp-webflow-webflow-mcp-server": "dist/index.js"
+  },
   "license": "MIT",
   "files": [
     "dist"
